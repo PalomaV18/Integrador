@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gestión Veterinaria - EcoPatitas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <img src="pages/assets/ecopatitas.jpg" alt="Logo EcoPatitas" />
+      <h2>EcoPatitas</h2>
+    </div>
+    <nav class="menu">
+      <button class="menu-btn active" data-view="dashboard">🏠 Resumen</button>
+      <button class="menu-btn" data-view="mascotas">🐶 Mascotas</button>
+      <button class="menu-btn" data-view="servicios">🩺 Servicios</button>
+      <button class="menu-btn" data-view="citas">📅 Citas</button>
+      <button class="menu-btn" data-view="facturar">💳 Facturar</button>
+      <button class="menu-btn" data-view="reportes">📊 Reportes</button>
+      <button id="logoutBtn">Cerrar sesión</button>
+
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div class="notif">Citas pendientes: <strong>3</strong></div>
+      <div class="user">
+        <img src="pages/assets/user.png" alt="Usuario" class="avatar" />
+        <span>Administrador</span>
+      </div>
+    </header>
+
+    <section id="content" class="content">
+      <!-- Contenido dinámico -->
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script>
+  if (!localStorage.getItem("token")) {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+</body>
+</html>
+

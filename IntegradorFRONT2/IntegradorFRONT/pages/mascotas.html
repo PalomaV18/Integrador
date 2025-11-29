@@ -1,0 +1,80 @@
+<!-- 🐶 SECCIÓN MASCOTAS -->
+<div class="card" style="flex-direction:column;align-items:flex-start">
+  <h2>Mascotas</h2>
+  <button id="btnAddMascota" class="action">Registrar Mascota</button>
+  <table id="tablaMascotas">
+    <thead>
+      <tr><th>Nombre</th><th>Especie</th><th>Propietario</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<!-- 🪟 MODAL -->
+<div id="modalMascota" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h3>Registrar Mascota</h3>
+    <form id="formMascota">
+      <label>Nombre:</label>
+      <input id="nombreMascota" required>
+
+      <label>Especie:</label>
+      <input id="especieMascota" required>
+
+      <label>Raza:</label>
+      <input id="razaMascota">
+
+      <label>Edad:</label>
+      <input id="edadMascota" type="number">
+
+      <label>Peso (kg):</label>
+      <input id="pesoMascota" type="number" step="0.1">
+
+      <label>Descripción:</label>
+      <textarea id="descripcionMascota"></textarea>
+
+      <label>Propietario:</label>
+      <select id="clienteSelect"></select>
+
+      <button type="submit">Guardar</button>
+    </form>
+  </div>
+</div>
+<!-- Botón y tabla -->
+<div class="card" style="flex-direction:column;align-items:flex-start">
+  <h2>Mascotas</h2>
+  <button id="btnAddMascota" class="action">Registrar Mascota</button>
+  <table id="tablaMascotas">
+    <thead>
+      <tr><th>Nombre</th><th>Especie</th><th>Propietario</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<!-- Modal de registro -->
+<div id="modalMascota" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h3>Registrar Mascota</h3>
+    <form id="formMascota">
+      <input id="nombreMascota" placeholder="Nombre" required />
+      <input id="especieMascota" placeholder="Especie" required />
+      <input id="razaMascota" placeholder="Raza" />
+      <input id="edadMascota" type="number" placeholder="Edad" />
+      <input id="pesoMascota" type="number" placeholder="Peso" />
+      <textarea id="descripcionMascota" placeholder="Descripción"></textarea>
+
+      <select id="clienteSelect"></select>
+
+      <button type="submit">Guardar Mascota</button>
+    </form>
+  </div>
+</div>
+
+
+<!-- Archivos externos -->
+<link rel="stylesheet" href="/css/modal.css">
+<script src="/js/mascotas.js"></script>
+

@@ -1,0 +1,54 @@
+<div class="card" style="flex-direction: column; align-items: flex-start;">
+  <h2>Citas</h2>
+  <button id="btnAddCita" class="action">Registrar Cita</button>
+
+  <table id="tablaCitas">
+    <thead>
+      <tr>
+        <th>Cliente</th>
+        <th>Mascota</th>
+        <th>Servicio</th>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<!-- 🔹 Modal de registro -->
+<div id="modalCita" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeModalCita">&times;</span>
+    <h3>Registrar Cita</h3>
+
+    <form id="formCita">
+      <label for="clienteSelect">Cliente:</label>
+      <select id="clienteSelect" required>
+        <option value="">-- Selecciona cliente --</option>
+      </select>
+
+      <label for="mascotaSelect">Mascota:</label>
+      <select id="mascotaSelect" required>
+        <option value="">-- Selecciona mascota --</option>
+      </select>
+
+      <label for="servicioSelect">Servicio:</label>
+      <select id="servicioSelect" required>
+        <option value="">-- Selecciona servicio --</option>
+      </select>
+
+      <label for="fechaCita">Fecha:</label>
+      <input type="date" id="fechaCita" required>
+
+      <label for="horaCita">Hora:</label>
+      <input type="time" id="horaCita" required>
+
+      <button type="submit" class="action">Guardar Cita</button>
+    </form>
+  </div>
+</div>
+
+<link rel="stylesheet" href="/css/modal.css">
+

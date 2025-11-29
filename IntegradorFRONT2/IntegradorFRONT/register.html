@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrarse | Veterinaria EcoPatitas</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <div class="logo">
+        <img src="pages/assets/ecopatitas.jpg" alt="Logo EcoPatitas">
+        <h2>Crear cuenta</h2>
+      </div>
+
+      <form id="registerForm">
+
+        <div class="input-group">
+          <label for="firstname">Nombre </label>
+          <input type="text" id="firstname" placeholder="Ej. Giancarlo" required>
+        </div>
+
+        <div class="input-group">
+          <label for="lastname">Apellido</label>
+          <input type="text" id="lastname" placeholder="Ej. Condori" required>
+        </div>
+
+        <div class="input-group">
+          <label for="country">Pais</label>
+          <input type="text" id="country" placeholder="Ej. Chile" required>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="username" placeholder="ejemplo@correo.com" required>
+        </div>
+
+        <div class="input-group">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="btn">Registrarme</button>
+
+        <p class="register-text">
+          ¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a>
+        </p>
+
+        <div id="registerMsg" class="message"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
